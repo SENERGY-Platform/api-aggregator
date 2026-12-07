@@ -4,10 +4,10 @@ go 1.27
 
 require (
 	github.com/SENERGY-Platform/device-repository v1.0.0
-	github.com/SENERGY-Platform/device-repository/v3 v3.15.2
+	github.com/SENERGY-Platform/device-repository/v3 v3.17.1
 	github.com/SENERGY-Platform/go-service-base/struct-logger v0.8.2
 	github.com/SENERGY-Platform/import-repository v0.5.2
-	github.com/SENERGY-Platform/models/go v0.0.0-20261124133222-4fa8ec1f8523
+	github.com/SENERGY-Platform/models/go v0.0.0-20261204110717-6d84c3e8bbba
 	github.com/SENERGY-Platform/service-commons v0.0.0-20261201094949-965e4db3037c
 	github.com/julienschmidt/httprouter v1.3.0
 	github.com/testcontainers/testcontainers-go v0.45.0
@@ -21,7 +21,7 @@ require (
 	github.com/SENERGY-Platform/developer-notifications v0.0.10 // indirect
 	github.com/SENERGY-Platform/gin-middleware v0.14.5 // indirect
 	github.com/SENERGY-Platform/mgw-cloud-proxy/cert-manager/lib v0.0.4 // indirect
-	github.com/SENERGY-Platform/permissions-v2 v1.2.1 // indirect
+	github.com/SENERGY-Platform/permissions-v2 v1.2.2 // indirect
 	github.com/bytedance/gopkg v0.1.4 // indirect
 	github.com/bytedance/sonic v1.15.5 // indirect
 	github.com/bytedance/sonic/loader v0.5.3 // indirect
